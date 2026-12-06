@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隱私權政策</title>
+<meta name="description" content="三國:迷你群雄 App 隱私權政策">
+<style>
+  :root {
+    --bg: #f7f3ea;
+    --surface: #ffffff;
+    --surface-2: #f1ead9;
+    --text: #2a2015;
+    --text-dim: #6b5c42;
+    --accent: #8a6a1a;
+    --accent-strong: #6e5414;
+    --border: rgba(120, 90, 30, 0.18);
+    --rule: rgba(120, 90, 30, 0.28);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b0704;
+      --surface: #150f09;
+      --surface-2: #1c140b;
+      --text: #e8dcc0;
+      --text-dim: #a89878;
+      --accent: #d4af6a;
+      --accent-strong: #e8c988;
+      --border: rgba(200, 160, 80, 0.18);
+      --rule: rgba(200, 160, 80, 0.22);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b0704;
+    --surface: #150f09;
+    --surface-2: #1c140b;
+    --text: #e8dcc0;
+    --text-dim: #a89878;
+    --accent: #d4af6a;
+    --accent-strong: #e8c988;
+    --border: rgba(200, 160, 80, 0.18);
+    --rule: rgba(200, 160, 80, 0.22);
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding-inline: 20px;
+    padding-block: 56px 80px;
+  }
+
+  header.page-head {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 8px;
+  }
+  .mark {
+    flex-shrink: 0;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    border: 1.5px solid var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Noto Serif TC", serif;
+    font-weight: 700;
+    font-size: 26px;
+    color: var(--accent);
+    background: var(--surface-2);
+  }
+  .head-text h1 {
+    margin: 0;
+    font-family: "Noto Serif TC", serif;
+    font-weight: 700;
+    font-size: clamp(22px, 5vw, 28px);
+    letter-spacing: 0.04em;
+    text-wrap: balance;
+  }
+  .head-text p {
+    margin: 2px 0 0;
+    color: var(--text-dim);
+    font-size: 14px;
+    letter-spacing: 0.02em;
+  }
+
+  .meta {
+    margin: 28px 0 40px;
+    padding: 14px 18px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 13.5px;
+    color: var(--text-dim);
+    display: grid;
+    gap: 6px;
+  }
+  .meta strong { color: var(--text); font-weight: 600; }
+
+  .summary {
+    margin: 0 0 44px;
+    padding: 20px 22px;
+    background: var(--surface-2);
+    border-left: 3px solid var(--accent);
+    border-radius: 4px;
+    font-size: 15.5px;
+  }
+  .summary p { margin: 0; }
+  .summary p + p { margin-top: 10px; }
+
+  section.clause {
+    margin-bottom: 36px;
+    padding-top: 28px;
+    border-top: 1px solid var(--rule);
+  }
+  section.clause:first-of-type { border-top: none; padding-top: 0; }
+
+  h2 {
+    font-family: "Noto Serif TC", serif;
+    font-weight: 700;
+    font-size: 19px;
+    letter-spacing: 0.02em;
+    margin: 0 0 4px;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    text-wrap: balance;
+  }
+  h2 .num {
+    font-family: "Noto Serif TC", serif;
+    font-size: 15px;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  h2 .en {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-style: italic;
+    font-size: 14px;
+    color: var(--text-dim);
+  }
+  .clause p { margin: 10px 0 0; font-size: 15.5px; }
+  .clause ul { margin: 10px 0 0; padding-left: 1.3em; }
+  .clause li { margin: 6px 0; font-size: 15.5px; }
+  .clause .en-body {
+    margin-top: 10px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 14.5px;
+    color: var(--text-dim);
+    line-height: 1.65;
+  }
+
+  .contact-box {
+    margin-top: 10px;
+    padding: 14px 16px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 15px;
+  }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--rule);
+    color: var(--text-dim);
+    font-size: 13px;
+    text-align: center;
+  }
+
+  @media (max-width: 480px) {
+    .wrap { padding-block: 40px 56px; }
+    header.page-head { gap: 12px; }
+    .mark { width: 44px; height: 44px; font-size: 22px; }
+  }
+</style>
+</head>
+<body>
+
+
+<div class="wrap">
+  <header class="page-head">
+    <div class="mark">將</div>
+    <div class="head-text">
+      <h1>三國:迷你群雄 ｜ 隱私權政策</h1>
+      <p>Three Kingdoms: Mini Warlords — Privacy Policy</p>
+    </div>
+  </header>
+
+  <div class="meta">
+    <div><strong>適用範圍</strong>：Android／iOS 版「三國:迷你群雄」App</div>
+    <div><strong>最後更新日期</strong>：2026 年 12 月 6 日 ｜ <strong>Last updated</strong>: December 6, 2026</div>
+  </div>
+
+  <div class="summary">
+    <p><strong>一句話版本：</strong>這是一款完全離線的單機策略遊戲。我們不會收集、傳輸、儲存或分享任何您的個人資料——因為 App 本身不具備網路連線功能，也沒有帳號系統。</p>
+    <p><strong>In short:</strong> This is a fully offline, single-device strategy game. We do not collect, transmit, store, or share any of your personal data — the app has no network functionality and no account system.</p>
+  </div>
+
+  <section class="clause">
+    <h2><span class="num">一</span>總則<span class="en">Overview</span></h2>
+    <p>「三國:迷你群雄」（以下稱「本 App」）是一款在您的裝置上獨立運作的回合制策略遊戲。本政策說明本 App 如何（不）處理您的資料。使用本 App 即表示您已閱讀並理解本政策。</p>
+    <p class="en-body">"Three Kingdoms: Mini Warlords" (the "App") is a turn-based strategy game that runs entirely on your device. This policy explains how the App does — and mostly does not — handle your data. By using the App, you acknowledge that you have read and understood this policy.</p>
+  </section>
+
+  <section class="clause">
+    <h2><span class="num">二</span>我們不收集任何資料<span class="en">We collect no data</span></h2>
+    <p>本 App 不會收集、記錄或傳輸以下（或任何其他）類型的資訊：</p>
+    <ul>
+      <li>姓名、電子郵件、電話等個人識別資訊</li>
+      <li>裝置識別碼、廣告 ID</li>
+      <li>位置資訊</li>
+      <li>聯絡人、相簿、麥克風等裝置內容或感應器資料</li>
+      <li>使用行為分析或崩潰回報（本 App 未整合任何第三方分析／追蹤 SDK）</li>
+    </ul>
+    <p class="en-body">The App does not collect, log, or transmit any personal identifiers, device/advertising IDs, location data, contacts/photos/microphone access, or usage analytics — no third-party analytics or tracking SDK is integrated.</p>
+  </section>
+
+  <section class="clause">
+    <h2><span class="num">三</span>本機儲存的內容<span class="en">What's stored on your device</span></h2>
+    <p>為了讓您能保存進度，本 App 會把以下內容儲存在「您裝置本機」的 App 專屬儲存空間內，<strong>從未上傳或傳送到任何伺服器</strong>：</p>
+    <ul>
+      <li>遊戲存檔（最多 6 組手動存檔 + 1 組背景自動存檔）</li>
+      <li>成就與統一天下紀錄</li>
+      <li>語言／音效靜音等偏好設定</li>
+    </ul>
+    <p>解除安裝本 App，即會一併清除上述所有本機資料。</p>
+    <p class="en-body">To let you keep your progress, the App stores save files, achievement records, and preferences such as language or audio settings in app-private local storage on your device only — this is never uploaded or transmitted anywhere. Uninstalling the App removes all of this data.</p>
+  </section>
+
+  <section class="clause">
+    <h2><span class="num">四</span>權限與網路連線<span class="en">Permissions &amp; network access</span></h2>
+    <p>本 App 不要求任何 Android／iOS 系統權限（不需要網路、儲存空間、相機、位置等授權），也不會建立任何網路連線。</p>
+    <p class="en-body">The App requests no system permissions (no network, storage, camera, or location access) and makes no network connections of any kind.</p>
+  </section>
+
+  <section class="clause">
+    <h2><span class="num">五</span>第三方服務<span class="en">Third-party services</span></h2>
+    <p>本 App 目前沒有廣告、沒有應用程式內購買，也未整合任何第三方 SDK（分析、廣告、社群登入等）。若未來版本加入上述任何服務，我們會在此頁面更新政策內容並調整上方「最後更新日期」。</p>
+    <p class="en-body">The App currently has no ads, no in-app purchases, and no integrated third-party SDKs. If a future version adds any of these, this page will be updated accordingly, with the "last updated" date revised.</p>
+  </section>
+
+  <section class="clause">
+    <h2><span class="num">六</span>兒童隱私<span class="en">Children's privacy</span></h2>
+    <p>由於本 App 不收集任何使用者的個人資料，這項保護對所有使用者（包含兒童）一視同仁地適用。</p>
+    <p class="en-body">Because the App collects no personal data from any user, this protection applies equally to all users, including children.</p>
+  </section>
+
+  <section class="clause">
+    <h2><span class="num">七</span>聯絡我們<span class="en">Contact us</span></h2>
+    <p>若您對本政策有任何疑問，歡迎透過以下方式與我們聯繫：</p>
+    <div class="contact-box">
+      <a href="mailto:dontung681212@gmail.com" style="color: var(--accent-strong); font-weight: 600; text-decoration: none;">dontung681212@gmail.com</a>
+    </div>
+  </section>
+
+  <footer>
+    三國:迷你群雄 Three Kingdoms: Mini Warlords
+  </footer>
+</div>
+
+</body>
+</html>
